@@ -7,4 +7,5 @@ Repositorio de archivos generados, organizado por tipo para encontrarlos y desca
 
 ## Entregas
 
-- [Fusion Reactor para Plus Engine: mod sin recompilar](./zip/modcharts/fusion-reactor-mod-sin-recompilar.zip): incluye el modchart en Lua, la clase externa y las instrucciones de instalación.
+- [Fusion Reactor para Plus Engine: versión optimizada](./zip/modcharts/fusion-reactor-mod-optimizado.zip): modchart en Lua y clase externa sin recompilar; sustituye a la versión anterior.
+- [Fusion Reactor: versión anterior](./zip/modcharts/fusion-reactor-mod-sin-recompilar.zip).
